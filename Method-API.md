@@ -1,4 +1,4 @@
-# Method API
+# 복용 방법 등록
 **[POST] http://localhost:{포트번호}/app/method/register**
 
 ### Client -> Server
