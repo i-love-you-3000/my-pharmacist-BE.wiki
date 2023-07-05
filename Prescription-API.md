@@ -1,5 +1,5 @@
-# 복용 방법 등록
-**[POST] http://localhost:{포트번호}/app/method/register**
+# 처방전 등록
+**[POST] http://localhost:{포트번호}/app/prescription/register**
 
 ### Client -> Server
 ```
@@ -23,8 +23,8 @@
 }
 ```
  ---
-# 복용 방법 조회
-**[GET] http://localhost:포트번호/app/method/**
+# 처방전 조회
+**[GET] http://localhost:포트번호/app/prescription/**
 
 ### Client -> Server
 ```
@@ -47,8 +47,8 @@
 }
 ```
 ---
-# 약 복용 방법 삭제
-**[DELETE] http://localhost:포트번호/app/method/**
+# 처방전 삭제
+**[DELETE] http://localhost:포트번호/app/prescription/**
 ```
 {
   "id": "id",
@@ -64,8 +64,8 @@
 }
 ```
 ---
-# 복용 방법 업데이트
-**[UPDATE] http://localhost:포트번호/app/method/**
+# 처방전 업데이트
+**[UPDATE] http://localhost:포트번호/app/prescription/**
 ```
 {
   "id": "id",
