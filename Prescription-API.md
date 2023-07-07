@@ -29,15 +29,15 @@
 ### Client -> Server
 ```
 {
-  "id": "id",
-  "itemSeq" : "202002585"
-  "registerDate" : "등록날짜"
+  "id": "id"
 }
 ```
 
 ### Server -> Client 
 ```
 {
+  "itemSeq" : "202002585",
+  "registerDate" : "등록날짜",
   "breakfast" : true/false,
   "lunch"  : true/false,
   "dinner"  : true/false,
@@ -64,6 +64,8 @@
 }
 ```
 ---
+
+
 # 처방전 업데이트
 **[UPDATE] http://localhost:포트번호/app/prescription/**
 ```
@@ -79,7 +81,32 @@
   "expPeriod" : "2023/07/05"
 }
 ```
+# 처방전 조회
+**[GET] http://localhost:포트번호/app/prescription/detail**
 
+### Client -> Server
+```
+{
+  "id": "id",
+  "itemSeq" : "202002585",
+  "registerDate" : "등록날짜"
+}
+```
+
+### Server -> Client 
+```
+{
+  "itemSeq" : "202002585",
+  "registerDate" : "등록날짜",
+  "breakfast" : true/false,
+  "lunch"  : true/false,
+  "dinner"  : true/false,
+  "baw" : "B 식전 / A 식후 / W 식중",
+  "intakePeriod" : 8,
+  "expPeriod" : "2023/07/05"
+}
+```
+---
 ### Server -> Client 
 ```
 {
