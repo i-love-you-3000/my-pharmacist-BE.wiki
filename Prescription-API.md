@@ -40,12 +40,6 @@
     "itemSeq" : "202002585",
     "registerDate" : "등록날짜",
     "itemName" : "약이름",
-    "breakfast" : true/false,
-    "lunch"  : true/false,
-    "dinner"  : true/false,
-    "baw" : "B 식전 / A 식후 / W 식중",
-    "intakePeriod" : 8,
-    "expPeriod" : "2023/07/05"
   },
 ]
 ```
