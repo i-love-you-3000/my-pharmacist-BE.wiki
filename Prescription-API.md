@@ -12,7 +12,7 @@
   "dinner"  : true/false,
   "baw" : "B 식전 / A 식후 / W 식중",
   "intakePeriod" : 8,
-  "expPeriod" : "2023/07/05"
+  "expPeriod" : "2023-07-05"
 }
 ```
 
@@ -67,7 +67,7 @@
   "dinner"  : true/false,
   "baw" : "B 식전 / A 식후 / W 식중",
   "intakePeriod" : 8,
-  "expPeriod" : "2023/07/05"
+  "expPeriod" : "2023-07-05"
 }
 ```
 ---
@@ -102,7 +102,7 @@
   "dinner"  : true/false,
   "baw" : "B 식전 / A 식후 / W 식중",
   "intakePeriod" : 8,
-  "expPeriod" : "2023/07/05"
+  "expPeriod" : "2023-07-05"
 }
 ```
 ---
