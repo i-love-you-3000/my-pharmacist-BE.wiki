@@ -24,7 +24,7 @@
 ```
 ---
 # 로그인
-**[GET] http://localhost:포트번호/app/users/login**
+**[GET] http://localhost:5000/app/users/login**
 
 ### Client -> Server
 ```
@@ -42,7 +42,7 @@
 ```
 ---
 # 로그아웃
-**[GET] http://localhost:포트번호/app/users/login**
+**[GET] http://localhost:5000/app/users/login**
 
 ### Server-> Client
 ```
@@ -51,7 +51,7 @@
 }
 ```
 # 사용자 정보
-**[GET] http://localhost:포트번호/app/users/info**
+**[GET] http://localhost:5000/app/users/profile**
 
 ### Client -> Server
 ```
@@ -64,22 +64,20 @@
 ```
 {
   "userName" : "이름",
-  "birth" : "생년월일(8자리)",
-  "sex" : "M or F",
   "breakfast" : "null or 00:00(24시간)",
   "lunch" : "null or 00:00(24시간)",
   "dinner" : "null or 00:00(24시간)"
 }
 ```
 # 사용자 정보 수정
+**[POST] http://localhost:5000/app/users/profile/update**
+
 ### Client -> Server
 ```
 {
   "id": "아이디",
   "pw": "password",
   "userName" : "이름",
-  "birth" : "생년월일(8자리)",
-  "sex" : "M or F",
   "breakfast" : "null or 00:00(24시간)",
   "lunch" : "null or 00:00(24시간)",
   "dinner" : "null or 00:00(24시간)"
