@@ -1,6 +1,6 @@
 # 회원가입
 
-**[POST] : http://localhost:{포트번호}/app/users/register**
+**[POST] : http://localhost:5000/app/users/register**
 
 ### Client -> Server
 ```
