@@ -5,7 +5,7 @@
 ```
 {
   "id": "id",
-  "itemSeq" : "202002585"
+  "itemName" : "202002585"
   "registerDate" : "등록날짜"
   "breakfast" : true/false,
   "lunch"  : true/false,
@@ -95,7 +95,7 @@
 ```
 {
   "id": "id",
-  "itemSeq" : "202002585"
+  "itemName" : "202002585"
   "registerDate" : "등록날짜"
   "breakfast" : true/false,
   "lunch"  : true/false,
